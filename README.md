@@ -19,4 +19,6 @@ Video overview: [CS50 SQL Final Project Submission - Music Management Database (
 * Identified and documented key limitations of the design, addressing crucial scalability challenges (e.g., database sharding) and opportunities for future expansion.
 * Developed a comprehensive suite of SQL queries to demonstrate core functionality and data manipulation.
 
-[ER Diagram](ERD.drawio.png)
+## ER Diagram
+<img width="1325" height="1192" alt="ERD drawio" src="https://github.com/user-attachments/assets/0c6891dd-d405-462c-96d0-f3c6b8ab85ee" />
+
