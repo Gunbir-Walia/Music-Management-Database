@@ -11,6 +11,7 @@ Video overview: [CS50 SQL Final Project Submission - Music Management Database (
 ├── Design
 │   ├── DESIGN.md
 │   ├── ERD.drawio.png
+├── .gitattributes
 └── README.md
 ```
 
